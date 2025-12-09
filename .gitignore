@@ -1,0 +1,45 @@
+# Dependências
+node_modules/
+*/node_modules/
+
+# Variáveis de ambiente (NUNCA enviar para GitHub)
+.env
+*/.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Prisma Client gerado
+*/generated/
+Backeand1/generated/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Arquivos de build
+/build
+*/build/
+
+# Arquivos temporários
+*.tmp
+*.temp
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Arquivos de documentação gerados (opcional)
+GUIA_INTEGRACAO_BACKEND_FRONTEND.md
+RESUMO_INTEGRACAO.md
+CORRECOES_APLICADAS.md
+
+# Arquivos de teste
+Backeand1/test-cadastro.js
